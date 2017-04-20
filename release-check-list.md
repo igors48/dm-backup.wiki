@@ -7,7 +7,12 @@ release process
 
 * create pull request develop -> master
 * merge pull request develop -> master
-
+* create release
+* publish release
+* deploy release to prod instance
 
 
 post release process 
+
+* review tickets
+* update dependencies in develop branch
