@@ -14,6 +14,7 @@ release process
 
 post release process 
 
+* create new version milestone
 * bump version in develop branch
-* review tickets
 * update dependencies in develop branch
+* review tickets
