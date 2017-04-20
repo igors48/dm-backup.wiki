@@ -9,10 +9,11 @@ release process
 * merge pull request develop -> master
 * create release
 * publish release
-* deploy release to prod instance
+* deploy release to prod instance - `mvn appengine:update -P prod`
 
 
 post release process 
 
+* bump version in develop branch
 * review tickets
 * update dependencies in develop branch
