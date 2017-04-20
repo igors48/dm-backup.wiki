@@ -10,6 +10,8 @@ release process
 * create release
 * publish release
 * deploy release to prod instance - `mvn appengine:update -P prod`
+* switch traffic to new version
+* delete uneeded old versions
 
 
 post release process 
