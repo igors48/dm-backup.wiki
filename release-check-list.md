@@ -5,5 +5,9 @@ pre conditions
 
 release process
 
+* create pull request develop -> master
+* merge pull request develop -> master
+
+
 
 post release process 
