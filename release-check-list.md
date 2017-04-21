@@ -17,7 +17,6 @@ release process
 post release process 
 
 * create new version milestone
-* bump version in pom file `<app.version></app.version>` in develop branch
 * bump version in pom file `<version></version>` in develop branch
 * update dependencies in develop branch to newest
 * review tickets
