@@ -1,12 +1,12 @@
 pre conditions
 
-* all tickets in develop branch
-* develop branch is tested
+* all tickets in release branch
+* release branch is tested
 
 release process
 
-* create pull request develop -> master
-* merge pull request develop -> master
+* create pull request release -> master
+* merge pull request release -> master
 * create release
 * publish release
 * deploy release to prod instance - `mvn appengine:update -P prod`
